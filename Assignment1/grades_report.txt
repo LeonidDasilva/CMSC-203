@@ -1,0 +1,6 @@
+Course: CMSC203
+Student: Alex Johnson
+Overall average: 88.57499999999999
+Base letter grade: B
+Final letter grade: B+
+Default configuration used: Yes
