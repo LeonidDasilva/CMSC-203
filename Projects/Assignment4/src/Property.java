@@ -60,9 +60,8 @@ public class Property {
 	 */
 	@Override
 	public String toString() {
-		return "Property Name: " + propertyName + ", City: " + city + ", Owner: " + owner + ", Rent Amount: " + rentAmount;
+		return propertyName + ", " + city + ", Rent: $" + String.format("%.2f", rentAmount) + ", Owner: " + owner;
 	}
-
 
 	//Setters
 	/**
